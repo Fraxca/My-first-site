@@ -5,14 +5,44 @@
   box-sizing: border-box;
 }
 
-/* Corpo */
+
+
 body {
-  font-family: 'Segoe UI', Arial, sans-serif;
-  background-color: #0F172A;
-  background: linear-gradient(to right, #384564, #0f163a);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   color: #d7d7d7;
   line-height: 1.6;
-  font-family: Georgia, 'Times New Roman', Times, serif;
+  background-color: #0b1121; /* Azul bem escuro profundo */
+  
+  /* Usaremos um padrão sutil de pontos ou linhas que não cansa a vista */
+  background-image: 
+    radial-gradient(circle at 2px 2px, rgba(255,255,255,0.05) 1px, transparent 0);
+  background-size: 40px 40px; /* Tamanho do padrão */
+  
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Criamos a animação em uma camada separada para não pesar no scroll */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 200%; /* Dobro da largura para poder correr */
+  height: 100%;
+  /* Imagem de nuvens ou névoa bem suave e transparente */
+  background: url('imagens1/back6.png') repeat-x;
+  opacity: 0.1; /* Quase invisível, apenas um detalhe */
+  z-index: -1;
+  animation: moveClouds 80s linear infinite;
+}
+
+@keyframes moveClouds {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
 }
 
 /* Cabeçalho */
@@ -175,8 +205,8 @@ footer {
   color: #f9f9f9;
   display: inline-block;
   padding: 10px 18px;
-  background: #151f2f;
-  box-shadow: 0 8px 8px rgba(0, 229, 255, 0.149);
+  background: #3131ff;
+  box-shadow: 0 8px 8px rgba(0, 229, 255, 0.421);
   color: #ffffff;
   border-radius: 10px;
   text-decoration: none;
