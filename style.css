@@ -84,15 +84,33 @@ section h2 {
   text-decoration: underline;
 }
 
-.imagem-direita img {
-  position: static;   
-  right: 100;             
-  top: 50px;           
+.icones-tecnologias {
+  display: flex;
+  justify-content: center; 
+  gap: 20px; 
+  margin: 0 auto;
+  padding: 0;
+}
+.icones-tecnologias img {
   max-width: 200px;
   height: auto;
+  display: block;
+  margin: 0;
+  padding: 0;
 }
 
 
+
+img {
+  padding: 0;
+  max-width: 300px;
+  display: block;
+  align-items: center;
+  justify-content: flex-end;
+  flex-direction: row;
+  height: auto;
+  
+}
 
 
 /* Rodapé */
@@ -115,6 +133,7 @@ footer {
 nov a {
   color: rgb(255, 152, 0);
   margin: 0 15px;
+  gap: 5px;
   text-decoration: none;
   font-weight: bold;
 }
