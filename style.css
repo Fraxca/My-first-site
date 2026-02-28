@@ -11,6 +11,7 @@ body {
   background: #b2a58f;
   color: #333;
   line-height: 1.6;
+  font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
 /* Cabeçalho */
@@ -19,10 +20,12 @@ header {
   color: white;
   padding: 20px;
   text-align: center;
+  font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
 header h1 {
   margin-bottom: 10px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
 nav a {
@@ -135,13 +138,6 @@ footer {
   }
 }
 
-nov a {
-  color: rgb(255, 152, 0);
-  margin: 0 15px;
-  gap: 5px;
-  text-decoration: none;
-  font-weight: bold;
-}
 
 #contato h2 {
   font-size: 2rem;   
@@ -149,7 +145,7 @@ nov a {
 }
 
 #contato p b {
-  font-size: 1.5rem; 
+  font-size: 1.2rem; 
   color: #222;
 }
 
