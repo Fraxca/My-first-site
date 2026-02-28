@@ -44,6 +44,7 @@ section {
 }
 
 section h2 {
+  font-size: 2rem;
   margin-bottom: 20px;
   color: #222;
   border-bottom: 2px solid #ff9800;
