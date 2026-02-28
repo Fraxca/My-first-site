@@ -8,8 +8,9 @@
 /* Corpo */
 body {
   font-family: 'Segoe UI', Arial, sans-serif;
-  background: #b2a58f;
-  color: #333;
+  background-color: #0F172A;
+  background: linear-gradient(to right, #384564, #0f163a);
+  color: #d7d7d7;
   line-height: 1.6;
   font-family: Georgia, 'Times New Roman', Times, serif;
 }
@@ -17,7 +18,7 @@ body {
 /* Cabeçalho */
 header {
   background: #222;
-  color: white;
+  color: rgb(255, 255, 255);
   padding: 20px;
   text-align: center;
   font-family: Georgia, 'Times New Roman', Times, serif;
@@ -36,23 +37,29 @@ nav a {
 }
 
 nav a:hover {
-  color: #ff9800;
+  color: #1d8bf1;
 }
 
 /* Seções */
 section {
-  padding: 50px 15px;
+  padding: 30px 15px;
   max-width: 1200px;
   margin: auto;
 }
 
 section h2 {
-  font-size: 2rem;
-  margin-bottom: 20px;
-  color: #222;
-  border-bottom: 2px solid #ff9800;
-  display: inline-block;
-  padding-bottom: 5px;
+  border-bottom: none;
+  position: relative;
+  margin-bottom: 25px;
+}
+
+section h2::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: #5495f8;
+  display: block;
+  margin-top: 8px;
 }
 
 section p {
@@ -62,17 +69,17 @@ section p {
 
 /* Projetos */
 .projeto {
-  background: rgb(143, 124, 87);
+  background: #151f2f;
   padding: 20px;
-  margin-bottom: 20px;
-  border-radius: 8px;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+  border-radius: 10px;
+  box-shadow: 0 8px 8px rgba(0, 229, 255, 0.162);
   transition: transform 0.2s ease;
 }
 
 .projeto:hover {
   transform: translateY(-5px) scale(1.05);
-  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  box-shadow: 0 8px 20px rgba(0, 229, 255, 0.676);
   transition: all 0.3s ease;
 }
 
@@ -84,7 +91,7 @@ section p {
 .projeto a {
   display: inline-block;
   margin-top: 10px;
-  color: #ff9800;
+  color: #25a6c3;
   text-decoration: none;
 }
 
@@ -149,5 +156,55 @@ footer {
   color: #222;
 }
 
+.badge {
+  background: #0489f5;
+  color: #222;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  margin-right: 6px;
+}
+
+#projetos-grid {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #ff9800;
+  color: #222;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.btn-outline {
+  
+  display: inline-flex;
+  align-items: center;
+  gap: 8px; 
+  padding: 10px 20px;
+  border-radius: 8px;
+  
+  
+  background-color: #0000ff;
+  color: #0F172A; 
+  
+  
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 0.9rem;
+  
+ 
+  transition: all 0.3s ease;
+}
 
 
+.btn-outline:hover {
+  background-color: #140060; 
+  transform: translateY(-2px); 
+  box-shadow: 0 4px 12px rgba(0, 204, 255, 0.3);
+}
