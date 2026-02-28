@@ -38,8 +38,8 @@ nav a:hover {
 
 /* Seções */
 section {
-  padding: 60px 20px;
-  max-width: 900px;
+  padding: 50px 15px;
+  max-width: 1200px;
   margin: auto;
 }
 
@@ -50,6 +50,7 @@ section h2 {
   display: inline-block;
   padding-bottom: 5px;
 }
+
 
 /* Projetos */
 .projeto {
@@ -62,8 +63,11 @@ section h2 {
 }
 
 .projeto:hover {
-  transform: translateY(-5px);
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
 }
+
 
 .projeto h3 {
   margin-bottom: 10px;
@@ -79,6 +83,17 @@ section h2 {
 .projeto a:hover {
   text-decoration: underline;
 }
+
+.imagem-direita img {
+  position: static;   
+  right: 100;             
+  top: 50px;           
+  max-width: 200px;
+  height: auto;
+}
+
+
+
 
 /* Rodapé */
 footer {
