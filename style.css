@@ -52,6 +52,10 @@ section h2 {
   padding-bottom: 5px;
 }
 
+section p {
+  font-size: 1rem;
+}
+
 
 /* Projetos */
 .projeto {
@@ -138,4 +142,16 @@ nov a {
   text-decoration: none;
   font-weight: bold;
 }
+
+#contato h2 {
+  font-size: 2rem;   
+  font-weight: bold;
+}
+
+#contato p b {
+  font-size: 1.5rem; 
+  color: #222;
+}
+
+
 
