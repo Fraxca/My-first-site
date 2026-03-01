@@ -1,0 +1,7 @@
+- This is my first personal portfolio website, developed using HTML5 and CSS3 only, with no frameworks or libraries.
+- The goal of this project was to learn and practice:
+- Semantic HTML structure
+- CSS styling and layout
+- Basic responsiveness
+- Project organization
+-This repository represents the beginning of my journey in web development and serves as a record of my learning progress.
